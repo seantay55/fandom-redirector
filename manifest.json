@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Fandom → Antifandom Redirector",
+  "version": "1.0",
+  "description": "Automatically redirects fandom.com URLs to antifandom.com for a faster experience.",
+  "permissions": [
+    "webNavigation",
+    "tabs"
+  ],
+  "host_permissions": [
+    "*://*.fandom.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  }
+}
